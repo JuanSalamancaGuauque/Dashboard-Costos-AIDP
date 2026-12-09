@@ -1,6 +1,6 @@
 # Dashboard de costos y operación de workflows en AIDP
 
-El [notebook de AIDP](dashboard_costos_aidp.ipynb) calcula y guarda estimaciones de costos por ejecución. El dashboard interactivo permite comparar periodos semanales y mensuales y filtrar por workflow, compute y tipo de disparo. Incluye indicadores de costo, ejecuciones exitosas, fallos, reintentos y duración.
+El [notebook de AIDP](Dashboard.ipynb) calcula y guarda estimaciones de costos por ejecución. El dashboard interactivo permite comparar periodos semanales y mensuales y filtrar por workflow, compute y tipo de disparo. Incluye indicadores de costo, ejecuciones exitosas, fallos, reintentos y duración.
 
 ## Requisitos
 
